@@ -1,7 +1,7 @@
 {
   "$schema": "https://raw.githubusercontent.com/runlix/build-workflow/c5acba22d15a58c37df6da817cafba993ad38132/schema/build-config.schema.json",
   "image": "ghcr.io/runlix/home-assistant",
-  "version": "2026.12.2",
+  "version": "2026.12.3",
   "defaults": {
     "test": ".ci/smoke-test.sh"
   },
@@ -14,7 +14,7 @@
       "build_args": {
         "BASE_REF": "ghcr.io/runlix/distroless-runtime-v2-canary:stable@sha256:63e1153d423fd6bf62a30a32aed6b35be30d732631756828d3c22e98cf9fc1b0",
         "BUILDER_REF": "docker.io/library/debian:bookworm-slim@sha256:89752e4ca018819124905ecbc6990f385c0e2aab3b7cf7ccb104d7ad3fc5ab5b",
-        "PACKAGE_URL": "https://github.com/home-assistant/core/archive/refs/tags/2026.12.2.tar.gz"
+        "PACKAGE_URL": "https://github.com/home-assistant/core/archive/refs/tags/2026.12.3.tar.gz"
       }
     },
     {
@@ -25,7 +25,7 @@
       "build_args": {
         "BASE_REF": "ghcr.io/runlix/distroless-runtime-v2-canary:stable@sha256:63e1153d423fd6bf62a30a32aed6b35be30d732631756828d3c22e98cf9fc1b0",
         "BUILDER_REF": "docker.io/library/debian:bookworm-slim@sha256:898b9f95fe67a02cfcc6bf94ad4876c4294e434edc9052e858cb430c2af40ec5",
-        "PACKAGE_URL": "https://github.com/home-assistant/core/archive/refs/tags/2026.12.2.tar.gz"
+        "PACKAGE_URL": "https://github.com/home-assistant/core/archive/refs/tags/2026.12.3.tar.gz"
       }
     },
     {
@@ -36,7 +36,7 @@
       "build_args": {
         "BASE_REF": "ghcr.io/runlix/distroless-runtime-v2-canary:debug@sha256:cfd34743b1ee70e1a01d16860e526cf3ae73210fc720c969960fcf927568c9a4",
         "BUILDER_REF": "docker.io/library/debian:bookworm-slim@sha256:89752e4ca018819124905ecbc6990f385c0e2aab3b7cf7ccb104d7ad3fc5ab5b",
-        "PACKAGE_URL": "https://github.com/home-assistant/core/archive/refs/tags/2026.12.2.tar.gz"
+        "PACKAGE_URL": "https://github.com/home-assistant/core/archive/refs/tags/2026.12.3.tar.gz"
       }
     },
     {
@@ -47,7 +47,7 @@
       "build_args": {
         "BASE_REF": "ghcr.io/runlix/distroless-runtime-v2-canary:debug@sha256:cfd34743b1ee70e1a01d16860e526cf3ae73210fc720c969960fcf927568c9a4",
         "BUILDER_REF": "docker.io/library/debian:bookworm-slim@sha256:898b9f95fe67a02cfcc6bf94ad4876c4294e434edc9052e858cb430c2af40ec5",
-        "PACKAGE_URL": "https://github.com/home-assistant/core/archive/refs/tags/2026.12.2.tar.gz"
+        "PACKAGE_URL": "https://github.com/home-assistant/core/archive/refs/tags/2026.12.3.tar.gz"
       }
     }
   ]
