@@ -1,13 +1,13 @@
 {
   "image": "ghcr.io/runlix/home-assistant",
   "version": "2026.12.2",
-  "sha": "58c3af71f5615b08aea54e491304c30df5a6f5e7",
-  "short_sha": "58c3af7",
-  "published_at": "2026-12-19T06:02:37Z",
+  "sha": "54b80896a734f740f604296c97432cd44a44251f",
+  "short_sha": "54b8089",
+  "published_at": "2026-12-19T13:02:33Z",
   "manifests": [
     {
       "tag": "2026.4.0-debug",
-      "digest": "sha256:7569d9289acc3af672e217fe472084242b93180ca04c454144941e750a1fd3ca",
+      "digest": "sha256:80d05d940fa8a255e0e37e054df3469c50f99528134041fc32119ae1afd7fba5",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
@@ -15,7 +15,7 @@
     },
     {
       "tag": "2026.4.0-stable",
-      "digest": "sha256:47e1b33dd09503fd9d4af76a0c4a7feb3b217624c95e9971e6943065f9fd70e7",
+      "digest": "sha256:77de0e557f0bad67c5cdd8f49630b3675618626329e3a96686ca116583b99a40",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
